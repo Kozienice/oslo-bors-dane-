@@ -1,6 +1,6 @@
 {
-  "uruchomienie_utc": "2026-12-09T18:28:25Z",
-  "uruchomienie_oslo": "2026-12-09 19:28 CET",
+  "uruchomienie_utc": "2026-12-09T20:59:05Z",
+  "uruchomienie_oslo": "2026-12-09 21:59 CET",
   "wersja_skryptu": "0.7.0",
   "zrodla": {
     "newsweb": {
@@ -15,208 +15,208 @@
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=VAR&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 5082,
-          "sha256": "f032ec8b2feb7ebca04dd3946e5cff8f065c8c0a5793355055b1964d621c4407",
-          "pobrano_utc": "2026-12-09T18:28:26Z"
+          "sha256": "e28fd146b1de456d7829cb70d5b88d9f2773810101baa5eb36d648f3923c2f4b",
+          "pobrano_utc": "2026-12-09T20:59:06Z"
         },
         {
           "plik": "data/raw/newsweb/lista/NAS.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=NAS&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 3460,
-          "sha256": "1162c0cb0bd388f52f56d04d33d44da4e624508bade1ab4471cf17b9bf86efa2",
-          "pobrano_utc": "2026-12-09T18:28:27Z"
+          "sha256": "2d869210871542f7c078d8fcb8ac66f63647d5fce7e2cdcc368edb7a54081bd7",
+          "pobrano_utc": "2026-12-09T20:59:06Z"
         },
         {
           "plik": "data/raw/newsweb/lista/AFG.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=AFG&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 2614,
-          "sha256": "7ead92378c6f2ff85876e55c9e8d31f6a70c2b726022d6025e8314d8ea1d522e",
-          "pobrano_utc": "2026-12-09T18:28:27Z"
+          "sha256": "6cb849b64e3acab7febd442eb3fddd01bf75dac4c0a3054fd60d6f93ce1f7a7c",
+          "pobrano_utc": "2026-12-09T20:59:07Z"
         },
         {
           "plik": "data/raw/newsweb/lista/TGS.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=TGS&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 2760,
-          "sha256": "682139a6a6f6d1437a240cf4d6ecfd59d88601344d94c3706d6af9140054c418",
-          "pobrano_utc": "2026-12-09T18:28:28Z"
+          "sha256": "c7c14039de9870b07f0520116592a214db2dd4e148a4f009b93d1afdccd04fab",
+          "pobrano_utc": "2026-12-09T20:59:07Z"
         },
         {
           "plik": "data/raw/newsweb/lista/BNOR.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=BNOR&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 3478,
-          "sha256": "a6eac86cec66338ca26339b72b727d0416382350975861a2a73e8036350f7e1a",
-          "pobrano_utc": "2026-12-09T18:28:28Z"
+          "sha256": "615e8c88db76ef9bb3b65bafba714ec8ff5813a875b7907b50cd1ffcd0aae5f7",
+          "pobrano_utc": "2026-12-09T20:59:08Z"
         },
         {
           "plik": "data/raw/newsweb/lista/EQNR.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=EQNR&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 3887,
-          "sha256": "80a4db738f732888a053fb40a89c658f843ab1810c43839e4fddd6e323c0353e",
-          "pobrano_utc": "2026-12-09T18:28:29Z"
+          "sha256": "b2114df5671936398e90fe43694b6a19c6940dd91cf0ad3fcb955f56d7a808a8",
+          "pobrano_utc": "2026-12-09T20:59:08Z"
         },
         {
           "plik": "data/raw/newsweb/lista/AKRBP.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=AKRBP&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 157,
-          "sha256": "b6a22de6d4de1e9ed266e9306142c37dc512c1cefa21064625d1f64bb6bd4021",
-          "pobrano_utc": "2026-12-09T18:28:29Z"
+          "sha256": "817009bac8ff78dc31a867946ca9e4f6fec66110f41564238f03f5db32c9bfa9",
+          "pobrano_utc": "2026-12-09T20:59:09Z"
         },
         {
           "plik": "data/raw/newsweb/lista/MPCC.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=MPCC&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 2759,
-          "sha256": "3703846cf4690fe038b607e8211a0f5b9f3393005632f35ab0c6f4a5eb6e31d7",
-          "pobrano_utc": "2026-12-09T18:28:30Z"
+          "sha256": "ca4f41a984e42bee7bf402b3eee20d1fd1a87cf58e577696728a70dcf3561d3c",
+          "pobrano_utc": "2026-12-09T20:59:09Z"
         },
         {
           "plik": "data/raw/newsweb/lista/HAUTO.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=HAUTO&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 1437,
-          "sha256": "227819175a089b58c53fca41542412edf3c98157db55239ddfd1ac5a7318ae52",
-          "pobrano_utc": "2026-12-09T18:28:31Z"
+          "sha256": "d5671e5f353ecab74bd0db097838cc3b5719774793625e1ba4b47c10cabef6fc",
+          "pobrano_utc": "2026-12-09T20:59:10Z"
         },
         {
           "plik": "data/raw/newsweb/lista/HAFNI.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=HAFNI&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 2287,
-          "sha256": "1ffdc95e04ae447892123593df26c64f1fb3118220a60c37b6be7339d09c52c9",
-          "pobrano_utc": "2026-12-09T18:28:31Z"
+          "sha256": "61403224df91008aa278c6edd0321fbaffa809a3e212c745365cfbdc53d66f18",
+          "pobrano_utc": "2026-12-09T20:59:10Z"
         },
         {
           "plik": "data/raw/newsweb/lista/FRO.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=FRO&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 1340,
-          "sha256": "1d7316ab69abfeb4c4f1e53410a2734ac1843bc9a4074ad32d0d7332575b5ef4",
-          "pobrano_utc": "2026-12-09T18:28:33Z"
+          "sha256": "3d155e1de221e5727aa41644adbf9a0c2a71bbe60c98d68b2f87bb1a3f8582ca",
+          "pobrano_utc": "2026-12-09T20:59:11Z"
         },
         {
           "plik": "data/raw/newsweb/lista/AKSO.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=AKSO&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 157,
-          "sha256": "c6aacb7a6c143170b5852439a0e92b5a055f00bf26ae88b644fe6f6ef32d049d",
-          "pobrano_utc": "2026-12-09T18:28:34Z"
+          "sha256": "059d1f2d4ca8ef52adee9d8d0f8d7056fe809779cebea677956473b263346231",
+          "pobrano_utc": "2026-12-09T20:59:11Z"
         },
         {
           "plik": "data/raw/newsweb/lista/SUBC.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=SUBC&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 1291,
-          "sha256": "8fe4b22e3670db34530550eb6fd3f03d7086b310f29c2c812d29feb3e02592ff",
-          "pobrano_utc": "2026-12-09T18:28:34Z"
+          "sha256": "4f4925a579f39faafca3d0f80d832e9e7ef8e236c5793313f125254efbaec4e8",
+          "pobrano_utc": "2026-12-09T20:59:12Z"
         },
         {
           "plik": "data/raw/newsweb/lista/KOG.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=KOG&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 5641,
-          "sha256": "e7d6c749e388d80202548610b01908be4d6b983cceb8cc4b8707423fb36214f9",
-          "pobrano_utc": "2026-12-09T18:28:35Z"
+          "sha256": "2184b28dfc14725561ccff193226eaf7dddbd18dd924ffa5caddeb263b72ab6d",
+          "pobrano_utc": "2026-12-09T20:59:12Z"
         },
         {
           "plik": "data/raw/newsweb/lista/MOWI.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=MOWI&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 1838,
-          "sha256": "9baeba39f73a143d059ab641074eb53bc44a79ff91123a6648ee5a5e5c754cb2",
-          "pobrano_utc": "2026-12-09T18:28:36Z"
+          "sha256": "d7a7515881d19497ea82bb4a37b20038a2821619d1431c12be27fcfe561ecccc",
+          "pobrano_utc": "2026-12-09T20:59:13Z"
         },
         {
           "plik": "data/raw/newsweb/lista/SALM.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=SALM&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 157,
-          "sha256": "7da3a91a0dc7f07db54cea9786d428a7c8d7849d85240e5d459f1244d9bcc923",
-          "pobrano_utc": "2026-12-09T18:28:37Z"
+          "sha256": "3446abbfb905a31d40fd11485b821e8486cd7cd72148d14c7a54966104471cc5",
+          "pobrano_utc": "2026-12-09T20:59:13Z"
         },
         {
           "plik": "data/raw/newsweb/lista/LSG.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=LSG&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 4171,
-          "sha256": "b048d82f99615ccfd08f49f2950fa45f441b83c095e5943fd84949bd5266d085",
-          "pobrano_utc": "2026-12-09T18:28:37Z"
+          "sha256": "1ba91f077b9b482772350b991b31b0d7981ffe2ae88bcfc34e96e33bc76b9980",
+          "pobrano_utc": "2026-12-09T20:59:14Z"
         },
         {
           "plik": "data/raw/newsweb/lista/BAKKA.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=BAKKA&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 2522,
-          "sha256": "d3291a2ec400a9ea5fb53533da5edf844d1f642691e9a367c7ccd9ac7eb835e4",
-          "pobrano_utc": "2026-12-09T18:28:38Z"
+          "sha256": "85f2e46768bac8311e4aae13d56c7b6f37793b340e651b185c631e70f8da249a",
+          "pobrano_utc": "2026-12-09T20:59:14Z"
         },
         {
           "plik": "data/raw/newsweb/lista/NOM.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=NOM&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 2062,
-          "sha256": "867d6d22b9de071ccccc692bf84de330b8d3f035d4823c53ac23e0086ed49905",
-          "pobrano_utc": "2026-12-09T18:28:38Z"
+          "sha256": "7f9af2a035833067318c6aab1e2a5167d9c658229d76f1de3c5d9617ea4cd323",
+          "pobrano_utc": "2026-12-09T20:59:15Z"
         },
         {
           "plik": "data/raw/newsweb/lista/TEKNA.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=TEKNA&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 809,
-          "sha256": "fea6d9e07b9174731bfd6a8148212dfb7b0689542ab72bb173079e5b9e6dda6e",
-          "pobrano_utc": "2026-12-09T18:28:39Z"
+          "sha256": "0e9a2c2b8534f77e0dc78735060bff9137319a9dc841821fe0383b68db74a638",
+          "pobrano_utc": "2026-12-09T20:59:15Z"
         },
         {
           "plik": "data/raw/newsweb/lista/NHY.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=NHY&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 1453,
-          "sha256": "d3985046a090ed0368556d214be35ec1aa4677ab7e1787adc5f5086803954333",
-          "pobrano_utc": "2026-12-09T18:28:39Z"
+          "sha256": "d703261084ca20f4f2931d5cdac77358d7513e0f4691573790d667117321cc27",
+          "pobrano_utc": "2026-12-09T20:59:16Z"
         },
         {
           "plik": "data/raw/newsweb/lista/VEI.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=VEI&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 5046,
-          "sha256": "3e9ba9fae349852220d31a6759ec120bdbc13653ce84abec459e624f69b41108",
-          "pobrano_utc": "2026-12-09T18:28:40Z"
+          "sha256": "47d28fc4e4719cd0452188a4853a50c90392db1feb38f7cdaf6a5976f3974b6e",
+          "pobrano_utc": "2026-12-09T20:59:16Z"
         },
         {
           "plik": "data/raw/newsweb/lista/SNTIA.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=SNTIA&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 5094,
-          "sha256": "efd822e96c297ee1676b10e2091eb02e0e3bed74f805f7e4c43aa287aef28567",
-          "pobrano_utc": "2026-12-09T18:28:42Z"
+          "sha256": "13c956c37ddcef9f8d36271cd6b3b4a686c89a5f05028ce02e768e73e2b7b868",
+          "pobrano_utc": "2026-12-09T20:59:17Z"
         },
         {
           "plik": "data/raw/newsweb/lista/NRC.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=NRC&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 1898,
-          "sha256": "4b928dbd3756e54f2a9b18db3225f291f2ce57ea4b747f06aa71b8d222f606f1",
-          "pobrano_utc": "2026-12-09T18:28:43Z"
+          "sha256": "199729f5b85619da4ef4802583f86a113b29f3b2ea877c529a4d4634c5e77a1f",
+          "pobrano_utc": "2026-12-09T20:59:17Z"
         },
         {
           "plik": "data/raw/newsweb/lista/POLAR.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=POLAR&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 2713,
-          "sha256": "403f30e7bdd24223f85d440c7dfa2c5eab7d2df471b8a8af9a2ac35f10647c09",
-          "pobrano_utc": "2026-12-09T18:28:43Z"
+          "sha256": "0ae4dcee99565dc8504629a7dd3af21dbf1fa61ffb05c29c148451a51f4b864f",
+          "pobrano_utc": "2026-12-09T20:59:17Z"
         },
         {
           "plik": "data/raw/newsweb/lista/GEM.json",
           "url": "https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=GEM&category=&fromDate=2026-11-25&toDate=2026-12-10",
           "http": 200,
           "bajty": 832,
-          "sha256": "e316c9140c179057688cec86ffb04bd1bf3842a0665d5a7df549d7f74d064abb",
-          "pobrano_utc": "2026-12-09T18:28:44Z"
+          "sha256": "b14ecb71b7a7f532aad776ad41432af491ff366aa84e2202722dbb0506322cb5",
+          "pobrano_utc": "2026-12-09T20:59:18Z"
         }
       ],
       "GET https://api3.oslo.oslobors.no/v1/newsreader/list?issuer=NAS&category=&fromDate=2026-11-25&toDate=2026-12-10": {
@@ -345,127 +345,6 @@
         "content_type": "application/json"
       }
     },
-    "newsweb_tresc": {
-      "GET https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688456": {
-        "http": 200,
-        "bajty": 1371,
-        "content_type": "application/json"
-      },
-      "pliki": [
-        {
-          "plik": "data/raw/newsweb/tresc/688456.json",
-          "url": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688456",
-          "http": 200,
-          "bajty": 1371,
-          "sha256": "29b7c86e26d1080014b7b32916e9f518a90aa13c54182f16e765ebfa0d106e9f",
-          "pobrano_utc": "2026-12-09T18:28:30Z"
-        },
-        {
-          "plik": "data/raw/newsweb/tresc/688437.json",
-          "url": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688437",
-          "http": 200,
-          "bajty": 2699,
-          "sha256": "30f0661cf8472d6ff484ac1a39b15dd4740fc235e8060197c67cb903b49705a3",
-          "pobrano_utc": "2026-12-09T18:28:32Z"
-        },
-        {
-          "plik": "data/raw/newsweb/tresc/688436.json",
-          "url": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688436",
-          "http": 200,
-          "bajty": 7831,
-          "sha256": "13bcda640518dee072c04836ed08da90a6bdc044cec121fac8de49d7ff33c60e",
-          "pobrano_utc": "2026-12-09T18:28:32Z"
-        },
-        {
-          "plik": "data/raw/newsweb/tresc/688507.json",
-          "url": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688507",
-          "http": 200,
-          "bajty": 4871,
-          "sha256": "8cb15ad044e20f3bc7315fa399ae429466b8ef8dd8feccee78e06512fecb777e",
-          "pobrano_utc": "2026-12-09T18:28:35Z"
-        },
-        {
-          "plik": "data/raw/newsweb/tresc/688506.json",
-          "url": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688506",
-          "http": 200,
-          "bajty": 4861,
-          "sha256": "b07399988fd42d3aeedd58622365b35beb05f8a1108983328d8a03bb379a4e14",
-          "pobrano_utc": "2026-12-09T18:28:36Z"
-        },
-        {
-          "plik": "data/raw/newsweb/tresc/688474.json",
-          "url": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688474",
-          "http": 200,
-          "bajty": 4849,
-          "sha256": "cb37ffd796ae16ed5732cd92ec6693a0618ea39a5c153e4ab68e1e02fcaab5d9",
-          "pobrano_utc": "2026-12-09T18:28:40Z"
-        },
-        {
-          "plik": "data/raw/newsweb/tresc/688473.json",
-          "url": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688473",
-          "http": 200,
-          "bajty": 4577,
-          "sha256": "5613e72c7173d2406b4d1a332e7ef2bf91fdb9b2d120bafdc020289fcdb7fb98",
-          "pobrano_utc": "2026-12-09T18:28:41Z"
-        },
-        {
-          "plik": "data/raw/newsweb/tresc/688451.json",
-          "url": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688451",
-          "http": 200,
-          "bajty": 4262,
-          "sha256": "b322fed123e3c07390cd0a26a319416ecb6d03007cfbabef49e6e410c465b37c",
-          "pobrano_utc": "2026-12-09T18:28:41Z"
-        },
-        {
-          "plik": "data/raw/newsweb/tresc/688450.json",
-          "url": "https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688450",
-          "http": 200,
-          "bajty": 3889,
-          "sha256": "83166189632ec14d1fb2ed3b26db36c09edb5dc25acf6665f5beb50af93eb3f3",
-          "pobrano_utc": "2026-12-09T18:28:42Z"
-        }
-      ],
-      "GET https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688437": {
-        "http": 200,
-        "bajty": 2699,
-        "content_type": "application/json"
-      },
-      "GET https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688436": {
-        "http": 200,
-        "bajty": 7831,
-        "content_type": "application/json"
-      },
-      "GET https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688507": {
-        "http": 200,
-        "bajty": 4871,
-        "content_type": "application/json"
-      },
-      "GET https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688506": {
-        "http": 200,
-        "bajty": 4861,
-        "content_type": "application/json"
-      },
-      "GET https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688474": {
-        "http": 200,
-        "bajty": 4849,
-        "content_type": "application/json"
-      },
-      "GET https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688473": {
-        "http": 200,
-        "bajty": 4577,
-        "content_type": "application/json"
-      },
-      "GET https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688451": {
-        "http": 200,
-        "bajty": 4262,
-        "content_type": "application/json"
-      },
-      "GET https://api3.oslo.oslobors.no/v1/newsreader/message?messageId=688450": {
-        "http": 200,
-        "bajty": 3889,
-        "content_type": "application/json"
-      }
-    },
     "norges_bank": {
       "GET https://data.norges-bank.no/api/data/EXR/B.USD+EUR+SEK.NOK.SP?format=csv&lastNObservations=30&locale=en": {
         "http": 200,
@@ -479,7 +358,7 @@
           "http": 200,
           "bajty": 11108,
           "sha256": "ad8c28f119b6b1dca7f3528779d230ffddc4b44916e0dc592810b529c14e66c5",
-          "pobrano_utc": "2026-12-09T18:28:45Z"
+          "pobrano_utc": "2026-12-09T20:59:19Z"
         }
       ]
     },
@@ -496,7 +375,7 @@
           "http": 200,
           "bajty": 170790,
           "sha256": "382aad216be76e478fe62edf376d99a28ec19d6e8078e19e60b05abe1b0ad616",
-          "pobrano_utc": "2026-12-09T18:28:46Z"
+          "pobrano_utc": "2026-12-09T20:59:20Z"
         },
         {
           "plik": "data/raw/fred/MCOILBRENTEU.csv",
@@ -504,7 +383,7 @@
           "http": 200,
           "bajty": 8163,
           "sha256": "3dbd131953b3de629c7e547f5eb6555d299bcaac3e26ba59ec1596b95dbfdd16",
-          "pobrano_utc": "2026-12-09T18:28:46Z"
+          "pobrano_utc": "2026-12-09T20:59:21Z"
         },
         {
           "plik": "data/raw/fred/PNGASEUUSDM.csv",
@@ -512,7 +391,7 @@
           "http": 200,
           "bajty": 11850,
           "sha256": "d6a1aca486d8a22e0b843e4656200d4b128715f0bf99d094e1c68f9d8db1f44b",
-          "pobrano_utc": "2026-12-09T18:28:47Z"
+          "pobrano_utc": "2026-12-09T20:59:21Z"
         }
       ],
       "GET https://fred.stlouisfed.org/graph/fredgraph.csv?id=MCOILBRENTEU": {
@@ -540,135 +419,135 @@
           "http": 200,
           "bajty": 90418,
           "sha256": "e7f84a9d604012c796476b6466158e29e61ce623150f77f656f27dda2523a018",
-          "pobrano_utc": "2026-12-09T18:28:49Z"
+          "pobrano_utc": "2026-12-09T20:59:23Z"
         }
       ]
     },
     "prasa": {
       "GET https://www.bygg.no/?lab_viewport=rss": {
         "http": 200,
-        "bajty": 57343,
+        "bajty": 58153,
         "content_type": "text/xml;charset=UTF-8"
       },
       "odpowiedzi": [
         {
           "url": "https://www.bygg.no/?lab_viewport=rss",
           "http": 200,
-          "bajty": 57343,
-          "sha256": "c00ea48b8cfb0c1cda534ddab4cdd4a82bd755115d45060c03623cb78ca4aa9e",
-          "pobrano_utc": "2026-12-09T18:28:53Z"
+          "bajty": 58153,
+          "sha256": "81c5432550456c0537844e51c6cd0bf8159d1791a597801895539b806969e45b",
+          "pobrano_utc": "2026-12-09T20:59:27Z"
         },
         {
           "url": "https://anlegg.bygg.no/?lab_viewport=rss",
           "http": 200,
           "bajty": 34340,
           "sha256": "d261df19bbd26d50cfe6e510edf9bb7494a7c91ae3109c4657b24cbeed8696e9",
-          "pobrano_utc": "2026-12-09T18:28:57Z"
+          "pobrano_utc": "2026-12-09T20:59:31Z"
         },
         {
           "url": "https://www.estatenyheter.no/?lab_viewport=rss",
           "http": 200,
           "bajty": 59322,
           "sha256": "afc69e9c5eb67fb7fed77b1648da488f93430130314a5ec8e92b0d05b05e7909",
-          "pobrano_utc": "2026-12-09T18:29:01Z"
+          "pobrano_utc": "2026-12-09T20:59:35Z"
         },
         {
           "url": "https://www.tu.no/?lab_viewport=rss",
           "http": 200,
           "bajty": 150669,
           "sha256": "32da95791966faf451181bb381ea4644a616a9138db7b647ac332a827b8abf55",
-          "pobrano_utc": "2026-12-09T18:29:05Z"
+          "pobrano_utc": "2026-12-09T20:59:39Z"
         },
         {
           "url": "https://www.shifter.no/?lab_viewport=rss",
           "http": 200,
           "bajty": 61773,
           "sha256": "723ed54b479c1ecec75024283b21818208ade901971e1a293ae9351ece12ba7f",
-          "pobrano_utc": "2026-12-09T18:29:09Z"
+          "pobrano_utc": "2026-12-09T20:59:43Z"
         },
         {
           "url": "https://www.kyst.no/?lab_viewport=rss",
           "http": 200,
           "bajty": 81548,
           "sha256": "89b769dad8edb0a6fbf9b55770b2e12dbb5ef12704cb2ff6facbeffd1174e230",
-          "pobrano_utc": "2026-12-09T18:29:12Z"
+          "pobrano_utc": "2026-12-09T20:59:47Z"
         },
         {
           "url": "https://ilaks.no/feed/",
           "http": 200,
-          "bajty": 20452,
-          "sha256": "624101a208e1c6e22b6736a8686a12b4cc6861717ea53e3a2724ce3464968a40",
-          "pobrano_utc": "2026-12-09T18:29:17Z"
+          "bajty": 20465,
+          "sha256": "548b8bf4ef7e808ec0bcc2931b6e459dd30a3734e74ff7d93d5654bcf6d386eb",
+          "pobrano_utc": "2026-12-09T20:59:51Z"
         },
         {
           "url": "https://anleggsmaskinen.no/feed/",
           "http": 200,
           "bajty": 105777,
           "sha256": "35a6d32c16a16d35756df407ce68d69a3d62af60fcb6cec196b28039ca9ed4da",
-          "pobrano_utc": "2026-12-09T18:29:46Z"
+          "pobrano_utc": "2026-12-09T21:00:19Z"
         },
         {
           "url": "https://www.vegvesen.no/rss",
           "http": 200,
           "bajty": 31559,
           "sha256": "8aa27d7a6e70c419e699a19dee731576d505034a62bcac2764e0d79a824ec293",
-          "pobrano_utc": "2026-12-09T18:29:50Z"
+          "pobrano_utc": "2026-12-09T21:00:24Z"
         },
         {
           "url": "https://www.boligprodusentene.no/rss",
           "http": 200,
           "bajty": 8010,
           "sha256": "343cd8115463912a5da046744d8c01af016e53b6616f2841c0a8f91bc104785d",
-          "pobrano_utc": "2026-12-09T18:29:54Z"
+          "pobrano_utc": "2026-12-09T21:00:27Z"
         },
         {
           "url": "https://www.energiogklima.no/rss.xml",
           "http": 200,
           "bajty": 35304,
-          "sha256": "02959c57c1aa7be6ded81c6008854651910ef237795919f330911fc0372f713c",
-          "pobrano_utc": "2026-12-09T18:30:22Z"
+          "sha256": "c72fb4168da0009a80c10e673e615ad423cccf83b74e749df6c8fe1bf5512be1",
+          "pobrano_utc": "2026-12-09T21:00:56Z"
         },
         {
           "url": "https://www.fishfarmingexpert.com/?lab_viewport=rss",
           "http": 200,
           "bajty": 59610,
           "sha256": "285e570c2c8916228fb376c5402d2af0b2b730c4547c87ed575e90ee32355cfc",
-          "pobrano_utc": "2026-12-09T18:30:50Z"
+          "pobrano_utc": "2026-12-09T21:01:24Z"
         },
         {
           "url": "https://gcaptain.com/feed/",
           "http": 200,
-          "bajty": 11844,
-          "sha256": "956b1326f53b7a03b9d1493dd99ca6971748d93597d4dc1e15ce0cf0567de40b",
-          "pobrano_utc": "2026-12-09T18:30:54Z"
+          "bajty": 11913,
+          "sha256": "f4f9e66f7b2e42426bfe85e89cb7ad516ede8b4d3d096a5ad9942c4af4eac070",
+          "pobrano_utc": "2026-12-09T21:01:27Z"
         },
         {
           "url": "https://www.hellenicshippingnews.com/feed/",
           "http": 200,
           "bajty": 19725,
           "sha256": "1ec205357c32e146b6c9458fabee1cf61025a5b7765588f277984a639c82f486",
-          "pobrano_utc": "2026-12-09T18:30:58Z"
+          "pobrano_utc": "2026-12-09T21:01:31Z"
         },
         {
           "url": "https://www.northernminer.com/feed/",
           "http": 200,
-          "bajty": 30467,
-          "sha256": "5097e7ac7aeb7d08aa0b2ddeb83fa8da678d00dcf863a6bb4c4ead0e7de1885a",
-          "pobrano_utc": "2026-12-09T18:31:01Z"
+          "bajty": 31207,
+          "sha256": "337fe85b04f3629bb2cfb924a4a5532e5933794e179fbf019dde6d9b077afbcd",
+          "pobrano_utc": "2026-12-09T21:01:35Z"
         },
         {
           "url": "https://ws.finansavisen.no/sitemap/sitemap-articles-2026-12.xml",
           "http": 200,
-          "bajty": 830988,
-          "sha256": "a0bc4d50d1f313900a2b9b7e848311282e128404531dfb30d87418c83946e100",
-          "pobrano_utc": "2026-12-09T18:31:13Z"
+          "bajty": 840859,
+          "sha256": "cad1697afd1558feb39327ca5a3fac06b1aeb789385ac29c8098243e2ea8e3cb",
+          "pobrano_utc": "2026-12-09T21:01:45Z"
         },
         {
           "url": "https://www.offshore-mag.com/sitemap-google-news.xml",
           "http": 200,
           "bajty": 4605,
           "sha256": "ee418240fc03bde50e1c644f3aa5c55060bcb19b6df7266b985fa211681874ad",
-          "pobrano_utc": "2026-12-09T18:31:16Z"
+          "pobrano_utc": "2026-12-09T21:01:49Z"
         }
       ],
       "GET https://anlegg.bygg.no/?lab_viewport=rss": {
@@ -698,7 +577,7 @@
       },
       "GET https://ilaks.no/feed/": {
         "http": 200,
-        "bajty": 20452,
+        "bajty": 20465,
         "content_type": "application/rss+xml; charset=UTF-8"
       },
       "GET https://www.offshore-energy.biz/feed": {
@@ -728,7 +607,7 @@
       },
       "GET https://www.investornytt.no/?lab_viewport=rss": {
         "http": 200,
-        "bajty": 419240,
+        "bajty": 424575,
         "content_type": "text/html; charset=utf-8"
       },
       "GET https://www.energiogklima.no/rss.xml": {
@@ -748,7 +627,7 @@
       },
       "GET https://gcaptain.com/feed/": {
         "http": 200,
-        "bajty": 11844,
+        "bajty": 11913,
         "content_type": "application/rss+xml; charset=UTF-8"
       },
       "GET https://www.hellenicshippingnews.com/feed/": {
@@ -758,12 +637,12 @@
       },
       "GET https://www.northernminer.com/feed/": {
         "http": 200,
-        "bajty": 30467,
+        "bajty": 31207,
         "content_type": "application/rss+xml; charset=UTF-8"
       },
       "GET https://ws.finansavisen.no/sitemap/sitemap-articles-2026-12.xml": {
         "http": 200,
-        "bajty": 830988,
+        "bajty": 840859,
         "content_type": "application/xml"
       },
       "GET https://www.offshore-mag.com/sitemap-google-news.xml": {
@@ -856,7 +735,7 @@
     "prasa": {
       "ok": true,
       "pozycji_w_kanalach": {
-        "bygg": 64,
+        "bygg": 65,
         "anlegg": 37,
         "estate": 65,
         "tu": 190,
@@ -874,12 +753,12 @@
         "gcaptain": 12,
         "hellenic_shipping": 20,
         "northernminer": 20,
-        "finansavisen": 697,
+        "finansavisen": 702,
         "offshore_mag": 9
       },
-      "wierszy_w_pliku": 12135,
+      "wierszy_w_pliku": 12145,
       "z_trafieniami": 1020,
-      "najnowszy": "2026-12-09T18:23:33Z",
+      "najnowszy": "2026-12-09T20:52:25Z",
       "pominiete_celowo": "dn.no, e24.no (warunki portali zabraniaja automatycznego przetwarzania)",
       "zapis": "tytul, data, adres, trafienia; bez leadu i bez surowych kopii kanalow (0.7.0)"
     },
@@ -889,5 +768,5 @@
       "zasada": "w repo zadnych danych o autorach wpisow (nazwa, id profilu, awatar, opis, kraj)"
     }
   },
-  "zakonczenie_utc": "2026-12-09T18:31:18Z"
+  "zakonczenie_utc": "2026-12-09T21:01:51Z"
 }
