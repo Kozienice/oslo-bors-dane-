@@ -1,5 +1,5 @@
 {
- "uruchomienie_utc": "2026-12-07T16:55:02Z",
+ "uruchomienie_utc": "2026-12-14T22:26:37Z",
  "wersja_skryptu": "0.2",
  "serie": {
   "US_FED_GORNA": {
@@ -10,8 +10,8 @@
    "opis": "Fed: gorna granica przedzialu stopy funduszy federalnych, %",
    "http": 200,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
-   "ostatnia_data": "2026-12-07",
-   "ostatnia_wartosc": "4.00",
+   "ostatnia_data": "2026-12-14",
+   "ostatnia_wartosc": "4.25",
    "obserwacji": 400
   },
   "US_IORB": {
@@ -22,8 +22,8 @@
    "opis": "Fed: oprocentowanie rezerw bankow (IORB), %",
    "http": 200,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB",
-   "ostatnia_data": "2026-12-07",
-   "ostatnia_wartosc": "3.90",
+   "ostatnia_data": "2026-12-15",
+   "ostatnia_wartosc": "4.15",
    "obserwacji": 400
   },
   "US_REZERWY": {
@@ -34,8 +34,8 @@
    "opis": "Fed: rezerwy bankow, mld USD (tygodniowo)",
    "http": 200,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL",
-   "ostatnia_data": "2026-12-02",
-   "ostatnia_wartosc": "2905422",
+   "ostatnia_data": "2026-12-09",
+   "ostatnia_wartosc": "2992295",
    "obserwacji": 400
   },
   "US_10Y": {
@@ -46,8 +46,8 @@
    "opis": "USA: rentownosc obligacji 10Y, %",
    "http": 200,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
-   "ostatnia_data": "2026-12-03",
-   "ostatnia_wartosc": "5.08",
+   "ostatnia_data": "2026-12-11",
+   "ostatnia_wartosc": "4.88",
    "obserwacji": 400
   },
   "US_10Y_REALNA": {
@@ -58,8 +58,8 @@
    "opis": "USA: realna rentownosc 10Y (TIPS), %",
    "http": 200,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
-   "ostatnia_data": "2026-12-03",
-   "ostatnia_wartosc": "2.95",
+   "ostatnia_data": "2026-12-11",
+   "ostatnia_wartosc": "2.79",
    "obserwacji": 400
   },
   "US_CPI": {
@@ -70,8 +70,8 @@
    "opis": "USA: CPI, indeks (r/r liczone w skrypcie)",
    "http": 200,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
-   "ostatnia_data": "2026-10-01",
-   "ostatnia_wartosc": "337.476",
+   "ostatnia_data": "2026-11-01",
+   "ostatnia_wartosc": "337.196",
    "obserwacji": 400
   },
   "US_BANKI_SKARB": {
@@ -82,8 +82,8 @@
    "opis": "USA: obligacje skarbowe i agencji w bankach komercyjnych, mld USD",
    "http": 200,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USGSEC",
-   "ostatnia_data": "2026-10-01",
-   "ostatnia_wartosc": "4787.0182",
+   "ostatnia_data": "2026-11-01",
+   "ostatnia_wartosc": "4865.1077",
    "obserwacji": 400
   },
   "US_BANKI_AKTYWA": {
@@ -94,8 +94,8 @@
    "opis": "USA: aktywa ogolem bankow komercyjnych, mld USD",
    "http": 200,
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TLAACBW027SBOG",
-   "ostatnia_data": "2026-11-25",
-   "ostatnia_wartosc": "26239.6904",
+   "ostatnia_data": "2026-12-02",
+   "ostatnia_wartosc": "26283.1398",
    "obserwacji": 400
   },
   "NO_10Y_OECD": {
@@ -142,7 +142,7 @@
    "opis": "Norges Bank: stopa depozytowa (styringsrenten), %",
    "http": 200,
    "url": "https://data.norges-bank.no/api/data/IR/B.KPRA.SD.R?format=csv&lastNObservations=400&locale=en",
-   "ostatnia_data": "2026-12-04",
+   "ostatnia_data": "2026-12-11",
    "ostatnia_wartosc": "4.5",
    "obserwacji": 400
   },
@@ -154,8 +154,8 @@
    "opis": "Norwegia: rentownosc obligacji 10Y (Norges Bank), %",
    "http": 200,
    "url": "https://data.norges-bank.no/api/data/GOVT_GENERIC_RATES/B.10Y.GBON?format=csv&lastNObservations=400&locale=en",
-   "ostatnia_data": "2026-12-04",
-   "ostatnia_wartosc": "4.196",
+   "ostatnia_data": "2026-12-11",
+   "ostatnia_wartosc": "4.093",
    "obserwacji": 400
   },
   "EA_DFR": {
@@ -178,8 +178,8 @@
    "opis": "Strefa euro: krzywa AAA, 10Y, %",
    "http": 200,
    "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y?format=csvdata&lastNObservations=400",
-   "ostatnia_data": "2026-12-04",
-   "ostatnia_wartosc": "3.2650067122",
+   "ostatnia_data": "2026-12-11",
+   "ostatnia_wartosc": "3.1660627265",
    "obserwacji": 400
   },
   "PL_10Y": {
@@ -190,9 +190,9 @@
    "opis": "Polska: rentownosc 10Y (kryterium konwergencji), %",
    "http": 200,
    "url": "https://data-api.ecb.europa.eu/service/data/IRS/M.PL.L.L40.CI.0000.PLN.N.Z?format=csvdata&lastNObservations=400",
-   "ostatnia_data": "2026-10",
-   "ostatnia_wartosc": "6.32",
-   "obserwacji": 310
+   "ostatnia_data": "2026-11",
+   "ostatnia_wartosc": "6.18",
+   "obserwacji": 311
   },
   "EA_BANKI_RZAD": {
    "ok": true,
@@ -265,50 +265,50 @@
   "data/represja/raw/fred/US_FED_GORNA.csv": {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU",
    "http": 200,
-   "bajty": 105082,
-   "sha256": "69f8f13c52064da1abd36936a37a0676dc86c156aff9ae347b6951023e695f45"
+   "bajty": 105194,
+   "sha256": "cf02e17249576630a4c63001a1b116a5a361a6cc6e5d9c20a43d38f02f63bc9d"
   },
   "data/represja/raw/fred/US_IORB.csv": {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB",
    "http": 200,
-   "bajty": 31350,
-   "sha256": "185ee8967e757e6fd9d156589b89d9a6454439cb047920435383602d948673f6"
+   "bajty": 31478,
+   "sha256": "902e67bb43c556c9fd8c9cbb0eead06fc3c5bb9ff2f2c5019ccc3c6a1bee8255"
   },
   "data/represja/raw/fred/US_REZERWY.csv": {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL",
    "http": 200,
-   "bajty": 22993,
-   "sha256": "c2923d034cbfca895bcd2a58feb95d8f36085b4d7258f122c80ed97e6cb20d6d"
+   "bajty": 23012,
+   "sha256": "28ae6a33001a17f7280d5a1d07837fddfde40c219ab02cf1ff9c2ddf063b80eb"
   },
   "data/represja/raw/fred/US_10Y.csv": {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10",
    "http": 200,
-   "bajty": 269627,
-   "sha256": "fc579c07790b8fd35d773ef004fc1de6234b2c4a781d1dd86f36f320ae271f0b"
+   "bajty": 269723,
+   "sha256": "a7fd97300ceab88575e387043854d621e6bdfad10d8a31e70de268d02a8dd8f5"
   },
   "data/represja/raw/fred/US_10Y_REALNA.csv": {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
    "http": 200,
-   "bajty": 99807,
-   "sha256": "815d4e05c53b6a7136d0a66ecb984f0bd460b366c56f63cd8a858ccdb6e13ee1"
+   "bajty": 99903,
+   "sha256": "55c4fd40917daef32d9a26a43f44ef598df3df3e9b71fba4b64f1b1cd3e8ad2b"
   },
   "data/represja/raw/fred/US_CPI.csv": {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
    "http": 200,
-   "bajty": 17782,
-   "sha256": "c9be2d4909ffd28d91f07df5d113151b0fe7ba602144ee6fd453d3bc8426efde"
+   "bajty": 17801,
+   "sha256": "4e5106a77e46ea483177288858343ee0d4d121dad1db846e6176d6ea50659080"
   },
   "data/represja/raw/fred/US_BANKI_SKARB.csv": {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USGSEC",
    "http": 200,
-   "bajty": 19131,
-   "sha256": "528c03da075d4005e74a7f6a1a49232b7ef84cd8a5b06bb432e807fdb93e025c"
+   "bajty": 19152,
+   "sha256": "438c3e0f552bd91a3fca6f14865476bd2edd5b68dddcdb6711fdabfbaa8bfcf5"
   },
   "data/represja/raw/fred/US_BANKI_AKTYWA.csv": {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TLAACBW027SBOG",
    "http": 200,
-   "bajty": 59912,
-   "sha256": "8e54a7c11236247753d84210ee2d8c2d6bf6c6b5a987461e7c236f3f2b7c5a56"
+   "bajty": 59934,
+   "sha256": "56689edb033687fa0d6348ef7770a4c67c35a0f4615667a3ce3b2e9d1df9d58f"
   },
   "data/represja/raw/fred/NO_10Y_OECD.csv": {
    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IRLTLT01NOM156N",
@@ -332,13 +332,13 @@
    "url": "https://data.norges-bank.no/api/data/IR/B.KPRA.SD.R?format=csv&lastNObservations=400&locale=en",
    "http": 200,
    "bajty": 34431,
-   "sha256": "a5aec45938bf4ab6fddb574f10b680fa31190a1a08c2b05da7ca8a00199b9c77"
+   "sha256": "891c48d30e43ffbdc6ee7a66803c26575b595aadce80e3a03ed4fe8d5e1be8c6"
   },
   "data/represja/raw/norges/NO_10Y.csv": {
    "url": "https://data.norges-bank.no/api/data/GOVT_GENERIC_RATES/B.10Y.GBON?format=csv&lastNObservations=400&locale=en",
    "http": 200,
    "bajty": 28456,
-   "sha256": "7ff606a9111a50b68fcce2826fd0aecfd889b870eb9630da31c5a771c5f58acc"
+   "sha256": "31d75ddef27511f651555a3806b4481f7c6231499e1eee5de6fd89b3a19b5827"
   },
   "data/represja/raw/ecb/EA_DFR.csv": {
    "url": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?format=csvdata&lastNObservations=400",
@@ -349,14 +349,14 @@
   "data/represja/raw/ecb/EA_10Y.csv": {
    "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y?format=csvdata&lastNObservations=400",
    "http": 200,
-   "bajty": 222809,
-   "sha256": "85d7c4b6c39bf52c9d9211c6771032f73e5eb485c2b8646bb2c81c4583ca0b17"
+   "bajty": 222810,
+   "sha256": "a31aab89de4967bd6c4097d090d27e7b49430e5a17e2eed359a462b41fe8af45"
   },
   "data/represja/raw/ecb/PL_10Y.csv": {
    "url": "https://data-api.ecb.europa.eu/service/data/IRS/M.PL.L.L40.CI.0000.PLN.N.Z?format=csvdata&lastNObservations=400",
    "http": 200,
-   "bajty": 219180,
-   "sha256": "dab52dadbdb4cae289b2ebb5d7de1b591838557c7b314bd9ae5ba278618ca2f2"
+   "bajty": 219886,
+   "sha256": "6a514cb8bdb826146768e70daa003433a4c92b1ad675b9bf3700ab26a2f059ac"
   },
   "data/represja/raw/ecb/EA_BANKI_RZAD.csv": {
    "url": "https://data-api.ecb.europa.eu/service/data/BSI/M.U2.N.A.A30.A.1.U2.2100.Z01.E?format=csvdata&lastNObservations=400",
