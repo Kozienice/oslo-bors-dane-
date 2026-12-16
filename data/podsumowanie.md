@@ -1,4 +1,4 @@
-# Oslo Bors - dane z 2026-12-16 01:46 CET (skrypt 0.7.0)
+# Oslo Bors - dane z 2026-12-16 03:20 CET (skrypt 0.7.0)
 
 Plik wygenerowany automatycznie z danych w tym repozytorium. Zadnej liczby nie wpisano recznie.
 
