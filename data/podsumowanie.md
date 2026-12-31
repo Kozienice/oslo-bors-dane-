@@ -1,8 +1,8 @@
-# Oslo Bors - dane z 2026-12-31 00:42 CET (skrypt 0.7.0)
+# Oslo Bors - dane z 2026-12-31 13:45 CET (skrypt 0.7.0)
 
 Plik wygenerowany automatycznie z danych w tym repozytorium. Zadnej liczby nie wpisano recznie.
 
-- API newsweb: 26/26 tickerow OK, 63 komunikatow w oknie 2026-12-16..2026-12-31; niepowodzenia: brak
+- API newsweb: 26/26 tickerow OK, 58 komunikatow w oknie 2026-12-17..2027-01-01; niepowodzenia: brak
 - Norges Bank: OK, ostatnia data 2026-12-30
 - FRED DCOILBRENTEU: OK 2026-12-29 88.09
 - FRED MCOILBRENTEU: OK 2026-11-01 95.66
@@ -10,7 +10,7 @@ Plik wygenerowany automatycznie z danych w tym repozytorium. Zadnej liczby nie w
 - Kursy Yahoo: WYLACZONE od 2026-10-24 - warunki Yahoo zabraniaja automatycznego zbierania danych i ich rozpowszechniania (bufor bezpieczenstwa)
 - Rekomendacje (MarketScreener): WYLACZONE od 2026-10-24 - regulaminy Nordnet i MarketScreener zabraniaja automatycznego pobierania i redystrybucji (bufor bezpieczenstwa)
 - Shorty Finanstilsynet (klasa 1): OK, 105 spolek z pozycjami, 97 aktywnych pozycji, ostatnie zdarzenie 2026-12-29
-- Prasa (kanaly RSS i mapy artykulow, tytul + data + adres): OK, 11017 naglowkow w prasa.csv (957 z trafieniami); w kanalach: {'bygg': 70, 'anlegg': 64, 'estate': 67, 'tu': 234, 'shifter': 56, 'kyst': 172, 'ilaks': 12, 'offshore_energy': 0, 'anleggsmaskinen': 20, 'vegvesen': 50, 'boligprodusentene': 4, 'investornytt': 0, 'energiogklima': 25, 'byggmesteren': 0, 'fishfarmingexpert': 65, 'gcaptain': 12, 'hellenic_shipping': 20, 'northernminer': 20, 'finansavisen': 2194, 'offshore_mag': 3}
+- Prasa (kanaly RSS i mapy artykulow, tytul + data + adres): OK, 11019 naglowkow w prasa.csv (958 z trafieniami); w kanalach: {'bygg': 54, 'anlegg': 39, 'estate': 0, 'tu': 236, 'shifter': 56, 'kyst': 174, 'ilaks': 12, 'offshore_energy': 0, 'anleggsmaskinen': 0, 'vegvesen': 50, 'boligprodusentene': 4, 'investornytt': 0, 'energiogklima': 25, 'byggmesteren': 0, 'fishfarmingexpert': 0, 'gcaptain': 12, 'hellenic_shipping': 20, 'northernminer': 20, 'finansavisen': 2236, 'offshore_mag': 2}
 - Kontrola autorow: OK
 
 Pliki: prasa.csv, komunikaty.csv, waluty.csv, shorty.csv, shorty_pozycje.csv, shorty_historia.csv, fred/*_ostatnie.csv, raw/ (odpowiedzi zrodel danych: newsweb, Norges Bank, FRED, Finanstilsynet), status.json
